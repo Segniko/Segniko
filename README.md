@@ -1,107 +1,34 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Segni Assaye, full-stack engineer, systems and backend" width="100%">
+</picture>
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,24&height=180&section=header&text=Segni%20Assaye&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=42" width="100%" />
+I'm a full-stack software engineer who specializes in systems and backend engineering. I work mostly in TypeScript, JavaScript and Python, and I've built web apps, a mobile app, APIs, bots and a crash monitoring tool.
 
-  <!-- Animated Typing Subtitle -->
-  <a href="https://github.com/Segniko">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Systems+Engineering;Building+Reliable+and+Scalable+Architecture" alt="Typing SVG" />
-  </a>
+I learned the fundamentals at ALX, starting with C and Unix, and I still like knowing how things work underneath.
 
-  <br/>
+[Portfolio](https://segni.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/segni-assaye-38055a283/) · [Email](mailto:segniassaye2@gmail.com) · [Telegram channel](https://t.me/Segnis_Sandbox)
 
-  <!-- Badges -->
-  <p>
-    <a href="https://segni.is-a.dev" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-segni.is--a.dev-58a6ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/segni-assaye-38055a283/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Segni%20Assaye-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:segniassaye2@gmail.com">
-      <img src="https://img.shields.io/badge/Email-segniassaye2%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://img.shields.io/badge/Location-Addis%20Ababa%2C%20Ethiopia-238636?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://komarev.com/ghpvc/?username=Segniko&label=Profile%20Views&color=58a6ff&style=flat-square" alt="Profile Views" />
-  </p>
+## Projects
 
-</div>
+**Apex** · [Website](https://apex-addis.vercel.app/) · [Code](https://github.com/Segniko/Apex)<br>
+Open-source crash monitoring. Agents for Go, Python and Node.js send crash reports to a Go server, which buffers them in Redis, stores them, and shows them on a live dashboard.<br>
+<sub>Go, Redis, CockroachDB, Protocol Buffers, Next.js</sub>
 
----
+**Deep Work** · [Website](https://usedeepwork.vercel.app/) · [Open the app](https://usedeepwork.pages.dev)<br>
+Tasks, goals and a journal in one place. It works offline and syncs between phone and web, with a new release every week.<br>
+<sub>React Native, Expo, SQLite</sub>
 
-### About
+**Relay** · In progress<br>
+A webhook delivery service, built so that events aren't lost when a server goes down.<br>
+<sub>TypeScript, Fastify, PostgreSQL, Docker</sub>
 
-```yaml
-Name: Segni Assaye
-Role: Software Engineer
-Location: Addis Ababa, Ethiopia
-Focus: Full-Stack Architecture & Systems Engineering
-Currently Learning: Systems Engineering
-```
+## Tools I work with
 
-Software engineer focused on building reliable, well-crafted software with durable architecture. Experienced across systems-level engineering in C and Unix environments, high-performance services in Go and C#, and modern full-stack web and mobile applications using React, Next.js, and Node.js.
-
----
-
-### Technical Skills
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,go,js,ts,java,react,nextjs,nodejs,express,graphql,mongodb,postgres,mysql,redis,docker,kubernetes,bash,linux,git,github,githubactions,gcp,postman,tailwind" alt="Technical Skills" />
-</div>
-
-<br/>
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | C, C++, C#, Python, Go, JavaScript (ES6+), TypeScript, Java, Bash / Shell |
-| **Frontend & Mobile** | React, Next.js, React Native, Tailwind CSS, HTML5, CSS3 |
-| **Backend & APIs** | Node.js, Express.js, GraphQL, REST APIs, Python (Flask) |
-| **Databases & Caching** | PostgreSQL, MongoDB, MySQL, Redis, SQLite, Microsoft SQL Server |
-| **DevOps & Infrastructure** | Docker, Kubernetes, Linux, Git, GitHub Actions, Google Cloud Platform, Postman, Vercel |
-
----
-
-### Projects
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **APEX** | High-performance crash monitoring and observability engine built for modern infrastructure. | Go, Next.js | [Website](https://apex-addis.vercel.app/) • [Repository](https://github.com/Segniko/Apex) |
-| **Deep Work** | Local-first focus application for tasks, goals, and thoughts, with an AI companion and offline reminders. | React Native, Expo, SQLite | [Website](https://usedeepwork.vercel.app/) |
-| **WinPort** | Interactive digital workspace with draggable, resizable windows, fluid animations, and custom themes. | React, Tailwind CSS, Framer Motion | [Website](https://winport.vercel.app/) |
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" valign="middle">
-        <img src="https://github-stats-extended.vercel.app/api?username=Segniko&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&custom_title=Total+Contributions&hide=stars,prs,issues&hide_rank=true&include_all_commits=true" alt="Total Contributions" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Segniko&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### Contact
-
-<div align="center">
-  <p>Available for engineering discussions, collaboration, and high-impact projects.</p>
-
-  <a href="https://segni.is-a.dev">
-    <img src="https://img.shields.io/badge/Website-segni.is--a.dev-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/segni-assaye-38055a283/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:segniassaye2@gmail.com">
-    <img src="https://img.shields.io/badge/Email-segniassaye2%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | TypeScript, JavaScript, Python, Go, C++, C |
+| **Backend** | Node.js, Fastify, Express, REST APIs |
+| **Data** | PostgreSQL, Redis, SQLite, MongoDB |
+| **Web and mobile** | React, Next.js, React Native, Tailwind CSS |
+| **Infrastructure** | Docker, Linux, Git, GitHub Actions |
