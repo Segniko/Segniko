@@ -27,8 +27,8 @@ A webhook delivery service, built so that events aren't lost when a server goes 
 
 | Area | Tools |
 | :-- | :-- |
-| **Languages** | TypeScript, JavaScript, Python, Go, C++, C |
-| **Backend** | Node.js, Fastify, Express, REST APIs |
+| **Languages** | TypeScript, JavaScript, Python, Java, Go, C++, C |
+| **Backend** | Node.js, Fastify, Express, REST APIs, GraphQL |
 | **Data** | PostgreSQL, Redis, SQLite, MongoDB |
 | **Web and mobile** | React, Next.js, React Native, Tailwind CSS |
-| **Infrastructure** | Docker, Linux, Git, GitHub Actions |
+| **Infrastructure** | Docker, Kubernetes, Linux, Git, GitHub Actions |
